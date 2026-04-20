@@ -1,0 +1,206 @@
+2026-04-19 15:11:43 | INFO | main:21 - 🚀 RAG Agent starting up...
+2026-04-19 15:11:43 | INFO | main:22 - Model: gpt-4o-mini | Collection: rag_documents
+2026-04-19 15:13:45 | INFO | app.utils.pdf_loader:26 - Loaded 1 pages from tmpwswkci9g.pdf
+2026-04-19 15:13:45 | INFO | app.services.chunker:53 - Chunked 1 pages → 9 chunks (size=512, overlap=50)
+2026-04-19 15:13:45 | INFO | app.repository.vector_store:54 - Upserted 9 chunks into ChromaDB
+2026-04-19 15:13:45 | INFO | app.api.routes.documents:47 - [POST /upload] Mehedi-Hasan-Mir-AI-Engineer-Resume.pdf → 9 chunks
+2026-04-19 15:14:27 | INFO | app.api.routes.chat:17 - [POST /api/chat] query='give me the summary of document'
+2026-04-19 15:14:27 | INFO | app.services.rag_pipeline:16 - [RAGPipeline] Query: 'give me the summary of document' | Session: string
+2026-04-19 15:14:27 | INFO | app.agent:118 - [Agent] Running query: give me the summary of document
+2026-04-19 15:14:27 | INFO | app.agent:58 - [Agent] Processing message #1
+2026-04-19 15:14:30 | INFO | app.agent:65 - [Agent] Response type: AIMessage
+2026-04-19 15:14:30 | INFO | app.tools.document_retriever:24 - [Tool: document_retriever] Query: summary
+2026-04-19 15:14:30 | INFO | app.services.hybrid_search:56 - Hybrid search: query='summary...', returned 9 results
+2026-04-19 15:14:30 | INFO | app.services.reranker:51 - Re-ranked 9 docs → top 5 selected. Top score: -4.5513
+2026-04-19 15:14:30 | INFO | app.tools.document_retriever:43 - [Tool: document_retriever] Returning 5 chunks
+2026-04-19 15:14:30 | INFO | app.agent:58 - [Agent] Processing message #1
+2026-04-19 15:14:30 | ERROR | app.api.routes.chat:25 - [POST /api/chat] Error: Error code: 400 - {'error': {'message': "Invalid parameter: messages with role 'tool' must be a response to a preceeding message with 'tool_calls'.", 'type': 'invalid_request_error', 'param': 'messages.[1].role', 'code': None}}
+2026-04-19 15:28:34 | INFO | main:25 - 🛑 RAG Agent shutting down.
+2026-04-19 15:28:53 | INFO | main:21 - 🚀 RAG Agent starting up...
+2026-04-19 15:28:53 | INFO | main:22 - Model: gpt-4o-mini | Collection: rag_documents
+2026-04-19 15:29:21 | INFO | app.utils.pdf_loader:26 - Loaded 1 pages from tmpdzwc_n91.pdf
+2026-04-19 15:29:21 | INFO | app.services.chunker:53 - Chunked 1 pages → 9 chunks (size=512, overlap=50)
+2026-04-19 15:29:21 | INFO | app.repository.vector_store:54 - Upserted 9 chunks into ChromaDB
+2026-04-19 15:29:21 | INFO | app.api.routes.documents:47 - [POST /upload] Mehedi-Hasan-Mir-AI-Engineer-Resume.pdf → 9 chunks
+2026-04-19 15:29:33 | INFO | app.api.routes.chat:17 - [POST /api/chat] query='hi'
+2026-04-19 15:29:33 | INFO | app.services.rag_pipeline:16 - [RAGPipeline] Query: 'hi' | Session: string
+2026-04-19 15:29:33 | INFO | app.agent:118 - [Agent] Running query: hi
+2026-04-19 15:29:33 | INFO | app.agent:58 - [Agent] Processing message #1
+2026-04-19 15:29:36 | INFO | app.agent:65 - [Agent] Response type: AIMessage
+2026-04-19 15:29:55 | INFO | app.api.routes.chat:17 - [POST /api/chat] query='give me summary of the document'
+2026-04-19 15:29:55 | INFO | app.services.rag_pipeline:16 - [RAGPipeline] Query: 'give me summary of the document' | Session: string
+2026-04-19 15:29:55 | INFO | app.agent:118 - [Agent] Running query: give me summary of the document
+2026-04-19 15:29:55 | INFO | app.agent:58 - [Agent] Processing message #1
+2026-04-19 15:29:57 | INFO | app.agent:65 - [Agent] Response type: AIMessage
+2026-04-19 15:29:57 | INFO | app.tools.document_retriever:24 - [Tool: document_retriever] Query: summary
+2026-04-19 15:29:57 | INFO | app.services.hybrid_search:56 - Hybrid search: query='summary...', returned 9 results
+2026-04-19 15:29:57 | INFO | app.services.reranker:51 - Re-ranked 9 docs → top 5 selected. Top score: -4.5513
+2026-04-19 15:29:57 | INFO | app.tools.document_retriever:43 - [Tool: document_retriever] Returning 5 chunks
+2026-04-19 15:29:57 | INFO | app.agent:58 - [Agent] Processing message #1
+2026-04-19 15:29:58 | ERROR | app.api.routes.chat:25 - [POST /api/chat] Error: Error code: 400 - {'error': {'message': "Invalid parameter: messages with role 'tool' must be a response to a preceeding message with 'tool_calls'.", 'type': 'invalid_request_error', 'param': 'messages.[1].role', 'code': None}}
+2026-04-19 15:30:25 | INFO | main:25 - 🛑 RAG Agent shutting down.
+2026-04-19 15:30:44 | INFO | main:21 - 🚀 RAG Agent starting up...
+2026-04-19 15:30:44 | INFO | main:22 - Model: gpt-4o-mini | Collection: rag_documents
+2026-04-19 15:30:56 | INFO | app.api.routes.chat:17 - [POST /api/chat] query='hi'
+2026-04-19 15:30:56 | INFO | app.services.rag_pipeline:16 - [RAGPipeline] Query: 'hi' | Session: string
+2026-04-19 15:30:56 | INFO | app.agent:118 - [Agent] Running query: hi
+2026-04-19 15:30:56 | INFO | app.agent:58 - [Agent] Processing message #1
+2026-04-19 15:30:57 | INFO | app.agent:65 - [Agent] Response type: AIMessage
+2026-04-19 15:54:44 | INFO | main:25 - 🛑 RAG Agent shutting down.
+2026-04-20 08:00:45 | INFO | main:21 - 🚀 RAG Agent starting up...
+2026-04-20 08:00:45 | INFO | main:22 - Model: gpt-4o-mini | Collection: rag_documents
+2026-04-20 08:01:30 | INFO | app.api.routes.chat:17 - [POST /api/chat] query='hi'
+2026-04-20 08:01:30 | INFO | app.services.rag_pipeline:16 - [RAGPipeline] Query: 'hi' | Session: string
+2026-04-20 08:01:30 | INFO | app.agent:119 - [Agent] Running query: hi
+2026-04-20 08:01:30 | INFO | app.agent:59 - [Agent] Processing message #1
+2026-04-20 08:01:33 | INFO | app.agent:66 - [Agent] Response type: AIMessage
+2026-04-20 08:01:51 | INFO | app.utils.pdf_loader:26 - Loaded 1 pages from tmpwyvtr47h.pdf
+2026-04-20 08:01:51 | INFO | app.services.chunker:53 - Chunked 1 pages → 9 chunks (size=512, overlap=50)
+2026-04-20 08:01:52 | INFO | app.repository.vector_store:54 - Upserted 9 chunks into ChromaDB
+2026-04-20 08:01:52 | INFO | app.api.routes.documents:47 - [POST /upload] Mehedi-Hasan-Mir-AI-Engineer-Resume.pdf → 9 chunks
+2026-04-20 08:02:15 | INFO | app.api.routes.chat:17 - [POST /api/chat] query='summarize the document'
+2026-04-20 08:02:15 | INFO | app.services.rag_pipeline:16 - [RAGPipeline] Query: 'summarize the document' | Session: string
+2026-04-20 08:02:15 | INFO | app.agent:119 - [Agent] Running query: summarize the document
+2026-04-20 08:02:15 | INFO | app.agent:59 - [Agent] Processing message #1
+2026-04-20 08:02:18 | INFO | app.agent:66 - [Agent] Response type: AIMessage
+2026-04-20 08:02:18 | INFO | app.tools.document_retriever:24 - [Tool: document_retriever] Query: summary
+2026-04-20 08:02:18 | INFO | app.services.hybrid_search:56 - Hybrid search: query='summary...', returned 9 results
+2026-04-20 08:02:18 | INFO | app.services.reranker:51 - Re-ranked 9 docs → top 5 selected. Top score: -4.5513
+2026-04-20 08:02:18 | INFO | app.tools.document_retriever:43 - [Tool: document_retriever] Returning 5 chunks
+2026-04-20 08:02:18 | INFO | app.agent:59 - [Agent] Processing message #4
+2026-04-20 08:02:22 | INFO | app.agent:66 - [Agent] Response type: AIMessage
+2026-04-20 08:02:22 | INFO | app.tools.structured_output:34 - [Tool: structured_output] Formatted answer (584 chars)
+2026-04-20 08:02:22 | INFO | app.agent:59 - [Agent] Processing message #6
+2026-04-20 08:02:26 | INFO | app.agent:66 - [Agent] Response type: AIMessage
+2026-04-20 12:41:33 | INFO | main:21 - 🚀 RAG Agent starting up...
+2026-04-20 12:41:33 | INFO | main:22 - Model: gpt-4o-mini | Collection: rag_documents
+2026-04-20 12:49:18 | INFO | main:25 - 🛑 RAG Agent shutting down.
+2026-04-20 12:50:19 | INFO | main:21 - 🚀 RAG Agent starting up...
+2026-04-20 12:50:19 | INFO | main:22 - Model: gpt-4o-mini | Collection: rag_documents
+2026-04-20 12:51:40 | INFO | app.utils.pdf_loader:26 - Loaded 1 pages from tmpkc5cwzfa.pdf
+2026-04-20 12:51:40 | INFO | app.services.chunker:53 - Chunked 1 pages → 9 chunks (size=512, overlap=50)
+2026-04-20 12:51:40 | INFO | app.repository.vector_store:124 - Upserted 9 chunks into ChromaDB
+2026-04-20 12:51:40 | INFO | app.api.routes.documents:47 - [POST /upload] Mehedi-Hasan-Mir-AI-Engineer-Resume.pdf → 9 chunks
+2026-04-20 13:05:20 | INFO | main:25 - 🛑 RAG Agent shutting down.
+2026-04-20 13:05:38 | INFO | main:21 - 🚀 RAG Agent starting up...
+2026-04-20 13:05:38 | INFO | main:22 - Model: gpt-4o-mini | Collection: rag_documents
+2026-04-20 13:12:25 | INFO | main:25 - 🛑 RAG Agent shutting down.
+2026-04-20 13:16:26 | INFO | main:21 - 🚀 RAG Agent starting up...
+2026-04-20 13:16:26 | INFO | main:22 - Model: gpt-4o-mini | Collection: rag_documents
+2026-04-20 15:34:15 | INFO | main:21 - 🚀 RAG Agent starting up...
+2026-04-20 15:34:15 | INFO | main:22 - Model: gpt-4o-mini | Collection: rag_documents
+2026-04-20 15:37:35 | INFO | app.api.routes.chat:32 - [POST /api/chat] role='user' query='hi'
+2026-04-20 15:37:35 | INFO | app.services.rag_pipeline:16 - [RAGPipeline] Query: 'hi' | Session: string
+2026-04-20 15:37:35 | INFO | app.agent:119 - [Agent] Running query: hi
+2026-04-20 15:37:35 | INFO | app.agent:59 - [Agent] Processing message #1
+2026-04-20 15:37:38 | INFO | app.agent:66 - [Agent] Response type: AIMessage
+2026-04-20 15:56:05 | INFO | main:25 - 🛑 RAG Agent shutting down.
+2026-04-20 15:56:19 | INFO | main:21 - 🚀 RAG Agent starting up...
+2026-04-20 15:56:19 | INFO | main:22 - Model: gpt-4o-mini | Collection: rag_documents
+2026-04-20 15:56:32 | INFO | main:21 - 🚀 RAG Agent starting up...
+2026-04-20 15:56:32 | INFO | main:22 - Model: gpt-4o-mini | Collection: rag_documents
+2026-04-20 15:57:04 | INFO | main:21 - 🚀 RAG Agent starting up...
+2026-04-20 15:57:04 | INFO | main:22 - Model: gpt-4o-mini | Collection: rag_documents
+2026-04-20 15:59:37 | INFO | app.utils.pdf_loader:26 - Loaded 1 pages from tmpczxks7lv.pdf
+2026-04-20 15:59:37 | INFO | app.services.chunker:53 - Chunked 1 pages → 9 chunks (size=512, overlap=50)
+2026-04-20 15:59:37 | INFO | app.repository.vector_store:124 - Upserted 9 chunks into ChromaDB
+2026-04-20 15:59:37 | INFO | app.api.routes.documents:47 - [POST /upload] Mehedi-Hasan-Mir-AI-Engineer-Resume.pdf → 9 chunks
+2026-04-20 16:00:35 | INFO | app.api.routes.chat:32 - [POST /api/chat] role='manager' query='hi'
+2026-04-20 16:00:35 | INFO | app.services.rag_pipeline:16 - [RAGPipeline] Query: 'hi' | Session: test
+2026-04-20 16:00:35 | INFO | app.agent:119 - [Agent] Running query: hi
+2026-04-20 16:00:35 | INFO | app.agent:59 - [Agent] Processing message #1
+2026-04-20 16:00:37 | INFO | app.agent:66 - [Agent] Response type: AIMessage
+2026-04-20 16:40:54 | INFO | main:25 - 🛑 RAG Agent shutting down.
+2026-04-20 17:26:42 | INFO | main:23 - 🚀 RAG Agent starting up...
+2026-04-20 17:26:42 | INFO | main:24 - Model: gpt-4o-mini | Collection: rag_documents
+2026-04-20 17:35:51 | INFO | main:27 - 🛑 RAG Agent shutting down.
+2026-04-20 17:45:46 | INFO | main:23 - 🚀 RAG Agent starting up...
+2026-04-20 17:45:46 | INFO | main:24 - Model: gpt-4o-mini | Collection: rag_documents
+2026-04-20 17:48:29 | INFO | app.utils.pdf_loader:26 - Loaded 1 pages from tmpwhimgwxw.pdf
+2026-04-20 17:48:29 | INFO | app.services.chunker:53 - Chunked 1 pages → 9 chunks (size=512, overlap=50)
+2026-04-20 17:48:30 | INFO | app.repository.vector_store:124 - Upserted 9 chunks into ChromaDB
+2026-04-20 17:48:30 | INFO | app.api.routes.documents:54 - [POST /upload] Mehedi-Hasan-Mir-AI-Engineer-Resume.pdf → 9 chunks
+2026-04-20 17:49:01 | INFO | app.api.routes.chat:40 - [POST /api/chat] role='admin' query='who is the mehedi'
+2026-04-20 17:49:01 | INFO | app.services.rag_pipeline:16 - [RAGPipeline] Query: 'who is the mehedi' | Session: string
+2026-04-20 17:49:01 | INFO | app.agent:119 - [Agent] Running query: who is the mehedi
+2026-04-20 17:49:01 | INFO | app.agent:59 - [Agent] Processing message #1
+2026-04-20 17:49:03 | INFO | app.agent:66 - [Agent] Response type: AIMessage
+2026-04-20 17:49:03 | INFO | app.tools.document_retriever:26 - [Tool: document_retriever] Query: Mehedi
+2026-04-20 17:49:03 | INFO | app.tools.document_retriever:32 - [Tool: document_retriever] Role: admin | Allowed: ['admin', 'manager', 'user']
+2026-04-20 17:49:03 | INFO | app.services.hybrid_search:55 - Hybrid search: query='Mehedi...', returned 9 results
+2026-04-20 17:49:03 | INFO | app.services.reranker:51 - Re-ranked 9 docs → top 5 selected. Top score: 4.8053
+2026-04-20 17:49:03 | INFO | app.tools.document_retriever:51 - [Tool: document_retriever] Returning 5 chunks
+2026-04-20 17:49:03 | INFO | app.agent:59 - [Agent] Processing message #4
+2026-04-20 17:49:04 | INFO | app.agent:66 - [Agent] Response type: AIMessage
+2026-04-20 17:49:04 | INFO | app.tools.web_search:22 - [Tool: web_search] Query: Mehedi
+2026-04-20 17:49:04 | INFO | app.tools.web_search:24 - [Tool: web_search] Got result (42 chars)
+2026-04-20 17:49:04 | INFO | app.agent:59 - [Agent] Processing message #6
+2026-04-20 17:49:07 | INFO | app.agent:66 - [Agent] Response type: AIMessage
+2026-04-20 17:49:07 | INFO | app.tools.structured_output:34 - [Tool: structured_output] Formatted answer (536 chars)
+2026-04-20 17:49:07 | INFO | app.agent:59 - [Agent] Processing message #8
+2026-04-20 17:49:09 | INFO | app.agent:66 - [Agent] Response type: AIMessage
+2026-04-20 18:07:24 | INFO | main:27 - 🛑 RAG Agent shutting down.
+2026-04-20 18:09:34 | INFO | main:23 - 🚀 RAG Agent starting up...
+2026-04-20 18:09:34 | INFO | main:24 - Model: gpt-4o-mini | Collection: rag_documents
+2026-04-20 18:10:48 | INFO | app.api.routes.chat:40 - [POST /api/chat] role='user' query='hi'
+2026-04-20 18:10:48 | INFO | app.services.rag_pipeline:16 - [RAGPipeline] Query: 'hi' | Session: string
+2026-04-20 18:10:48 | INFO | app.agent:119 - [Agent] Running query: hi
+2026-04-20 18:10:48 | INFO | app.agent:59 - [Agent] Processing message #1
+2026-04-20 18:10:50 | INFO | app.agent:66 - [Agent] Response type: AIMessage
+2026-04-20 18:11:03 | INFO | app.api.routes.chat:40 - [POST /api/chat] role='user' query='who is mehedi'
+2026-04-20 18:11:03 | INFO | app.services.rag_pipeline:16 - [RAGPipeline] Query: 'who is mehedi' | Session: string
+2026-04-20 18:11:03 | INFO | app.agent:119 - [Agent] Running query: who is mehedi
+2026-04-20 18:11:03 | INFO | app.agent:59 - [Agent] Processing message #1
+2026-04-20 18:11:06 | INFO | app.agent:66 - [Agent] Response type: AIMessage
+2026-04-20 18:11:06 | INFO | app.tools.document_retriever:26 - [Tool: document_retriever] Query: Mehedi
+2026-04-20 18:11:06 | INFO | app.tools.document_retriever:32 - [Tool: document_retriever] Role: user | Allowed: ['user']
+2026-04-20 18:11:06 | INFO | app.services.hybrid_search:55 - Hybrid search: query='Mehedi...', returned 9 results
+2026-04-20 18:11:06 | INFO | app.services.reranker:51 - Re-ranked 9 docs → top 5 selected. Top score: 4.8053
+2026-04-20 18:11:06 | INFO | app.tools.document_retriever:51 - [Tool: document_retriever] Returning 5 chunks
+2026-04-20 18:11:06 | INFO | app.agent:59 - [Agent] Processing message #4
+2026-04-20 18:11:10 | INFO | app.agent:66 - [Agent] Response type: AIMessage
+2026-04-20 18:11:10 | INFO | app.tools.structured_output:34 - [Tool: structured_output] Formatted answer (533 chars)
+2026-04-20 18:11:10 | INFO | app.agent:59 - [Agent] Processing message #6
+2026-04-20 18:11:13 | INFO | app.agent:66 - [Agent] Response type: AIMessage
+2026-04-20 18:25:28 | INFO | main:27 - 🛑 RAG Agent shutting down.
+2026-04-20 19:52:17 | INFO | main:23 - 🚀 RAG Agent starting up...
+2026-04-20 19:52:17 | INFO | main:24 - Model: gpt-4o-mini | Collection: rag_documents
+2026-04-20 19:54:05 | INFO | app.utils.pdf_loader:26 - Loaded 1 pages from tmpbe85gen8.pdf
+2026-04-20 19:54:05 | INFO | app.services.chunker:53 - Chunked 1 pages → 9 chunks (size=512, overlap=50)
+2026-04-20 19:54:06 | INFO | app.repository.vector_store:124 - Upserted 9 chunks into ChromaDB
+2026-04-20 19:54:06 | INFO | app.api.routes.documents:64 - [POST /upload] Mehedi-Hasan-Mir-AI-Engineer-Resume.pdf → 9 chunks
+2026-04-20 19:55:08 | INFO | app.api.routes.chat:40 - [POST /api/chat] role='user' query='who is mehedi'
+2026-04-20 19:55:08 | INFO | app.services.rag_pipeline:16 - [RAGPipeline] Query: 'who is mehedi' | Session: string
+2026-04-20 19:55:08 | INFO | app.agent:119 - [Agent] Running query: who is mehedi
+2026-04-20 19:55:08 | INFO | app.agent:59 - [Agent] Processing message #1
+2026-04-20 19:55:09 | INFO | app.agent:66 - [Agent] Response type: AIMessage
+2026-04-20 19:55:09 | INFO | app.tools.document_retriever:26 - [Tool: document_retriever] Query: Mehedi
+2026-04-20 19:55:09 | INFO | app.tools.document_retriever:32 - [Tool: document_retriever] Role: user | Allowed: ['user']
+2026-04-20 19:55:09 | ERROR | app.tools.document_retriever:55 - [Tool: document_retriever] Error: division by zero
+2026-04-20 19:55:09 | INFO | app.agent:59 - [Agent] Processing message #4
+2026-04-20 19:55:11 | INFO | app.agent:66 - [Agent] Response type: AIMessage
+2026-04-20 19:55:11 | INFO | app.tools.web_search:22 - [Tool: web_search] Query: who is Mehedi
+2026-04-20 19:55:11 | INFO | app.tools.web_search:24 - [Tool: web_search] Got result (860 chars)
+2026-04-20 19:55:11 | INFO | app.agent:59 - [Agent] Processing message #6
+2026-04-20 19:55:12 | INFO | app.agent:66 - [Agent] Response type: AIMessage
+2026-04-20 19:55:12 | INFO | app.tools.web_search:22 - [Tool: web_search] Query: Mehedi biography
+2026-04-20 19:55:13 | INFO | app.tools.web_search:24 - [Tool: web_search] Got result (42 chars)
+2026-04-20 19:55:13 | INFO | app.agent:59 - [Agent] Processing message #8
+2026-04-20 19:55:14 | INFO | app.agent:66 - [Agent] Response type: AIMessage
+2026-04-20 19:55:14 | INFO | app.tools.web_search:22 - [Tool: web_search] Query: Mehedi name meaning or notable people
+2026-04-20 19:55:15 | INFO | app.tools.web_search:24 - [Tool: web_search] Got result (42 chars)
+2026-04-20 19:55:15 | INFO | app.agent:59 - [Agent] Processing message #10
+2026-04-20 19:55:15 | INFO | app.agent:66 - [Agent] Response type: AIMessage
+2026-04-20 19:55:15 | INFO | app.tools.web_search:22 - [Tool: web_search] Query: Mehedi
+2026-04-20 19:55:16 | INFO | app.tools.web_search:24 - [Tool: web_search] Got result (42 chars)
+2026-04-20 19:55:16 | INFO | app.agent:59 - [Agent] Processing message #12
+2026-04-20 19:55:16 | INFO | app.agent:66 - [Agent] Response type: AIMessage
+2026-04-20 19:55:16 | INFO | app.tools.web_search:22 - [Tool: web_search] Query: Mehedi notable person
+2026-04-20 19:55:17 | INFO | app.tools.web_search:24 - [Tool: web_search] Got result (42 chars)
+2026-04-20 19:55:17 | INFO | app.agent:59 - [Agent] Processing message #14
+2026-04-20 19:55:18 | INFO | app.agent:66 - [Agent] Response type: AIMessage
+2026-04-20 19:55:18 | INFO | app.tools.web_search:22 - [Tool: web_search] Query: Mehedi famous people
+2026-04-20 19:55:18 | INFO | app.tools.web_search:24 - [Tool: web_search] Got result (42 chars)
+2026-04-20 19:55:18 | INFO | app.agent:59 - [Agent] Processing message #16
+2026-04-20 19:55:20 | INFO | app.agent:66 - [Agent] Response type: AIMessage
+2026-04-20 20:04:10 | INFO | main:27 - 🛑 RAG Agent shutting down.
